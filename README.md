@@ -67,13 +67,16 @@ The infrastructure is hosted on **Amazon Web Services (AWS)** inside a custom Vi
 DevOps-Fundamentals-Project/
 ├── README.md                  # Complete project documentation
 ├── index.html                 # Deployed webpage hosted on Apache
+├── health-check.sh            # Script 1: CPU, memory, disk, users, processes & uptime
+├── apache-monitor.sh          # Script 2: Apache service check & auto-restart
+├── backup.sh                  # Script 3: Timestamped compressed website backup
 ├── log-report.txt             # System & SSH log monitoring report
-├── scripts/
-│   ├── health-check.sh        # Script 1: CPU, memory, disk, users, processes & uptime
-│   ├── apache-monitor.sh      # Script 2: Apache service check & auto-restart
-│   └── backup.sh              # Script 3: Timestamped compressed website backup
-├── documentation/             # Additional project PDF/reports
-└── screenshots/               # Execution proofs (EC2, webpage, Git, scripts, logs)
+├── screenshots/
+│   ├── aws-setup.png          # AWS VPC, Subnet, IGW & EC2 setup proof
+│   ├── website.png            # Live website accessible via EC2 Public IP
+│   └── github.png             # GitHub repository, branches & commits proof
+└── documentation/
+    └── Project_Report.pdf     # Complete project report PDF
 ```
 
 ---
@@ -157,13 +160,16 @@ The infrastructure is hosted on **Amazon Web Services (AWS)** inside a custom Vi
 DevOps-Fundamentals-Project/
 ├── README.md                  # Complete project documentation
 ├── index.html                 # Deployed webpage hosted on Apache
+├── health-check.sh            # Script 1: CPU, memory, disk, users, processes & uptime
+├── apache-monitor.sh          # Script 2: Apache service check & auto-restart
+├── backup.sh                  # Script 3: Timestamped compressed website backup
 ├── log-report.txt             # System & SSH log monitoring report
-├── scripts/
-│   ├── health-check.sh        # Script 1: CPU, memory, disk, users, processes & uptime
-│   ├── apache-monitor.sh      # Script 2: Apache service check & auto-restart
-│   └── backup.sh              # Script 3: Timestamped compressed website backup
-├── documentation/             # Additional project PDF/reports
-└── screenshots/               # Execution proofs (EC2, webpage, Git, scripts, logs)
+├── screenshots/
+│   ├── aws-setup.png          # AWS VPC, Subnet, IGW & EC2 setup proof
+│   ├── website.png            # Live website accessible via EC2 Public IP
+│   └── github.png             # GitHub repository, branches & commits proof
+└── documentation/
+    └── Project_Report.pdf     # Complete project report PDF
 ```
 
 ---
