@@ -1,0 +1,79 @@
+====================================================================
+              LINUX SYSTEM LOG MONITORING REPORT
+====================================================================
+Generated On : Sat Dec 12 14:28:57 UTC 2026
+Hostname     : ip-172-31-39-192
+====================================================================
+
+1. FAILED LOGIN ATTEMPTS
+--------------------------------------------------------------------
+2026-12-12T14:27:41.749361+00:00 ip-172-31-39-192 sshd-session[5906]: Disconnected from invalid user pi 152.52.229.26 port 51356 [preauth]
+2026-12-12T14:27:49.376736+00:00 ip-172-31-39-192 sshd-session[5908]: Invalid user test2 from 152.52.229.26 port 51518
+2026-12-12T14:27:50.783364+00:00 ip-172-31-39-192 sshd-session[5908]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51518 ssh2 [preauth]
+2026-12-12T14:27:50.783583+00:00 ip-172-31-39-192 sshd-session[5908]: Disconnecting invalid user test2 152.52.229.26 port 51518: Too many authentication failures [preauth]
+2026-12-12T14:27:57.755777+00:00 ip-172-31-39-192 sshd-session[5910]: Invalid user test2 from 152.52.229.26 port 51644
+2026-12-12T14:27:59.187725+00:00 ip-172-31-39-192 sshd-session[5910]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51644 ssh2 [preauth]
+2026-12-12T14:27:59.187928+00:00 ip-172-31-39-192 sshd-session[5910]: Disconnecting invalid user test2 152.52.229.26 port 51644: Too many authentication failures [preauth]
+2026-12-12T14:28:07.317776+00:00 ip-172-31-39-192 sshd-session[5912]: Invalid user test2 from 152.52.229.26 port 51888
+2026-12-12T14:28:07.891172+00:00 ip-172-31-39-192 sshd-session[5912]: Disconnected from invalid user test2 152.52.229.26 port 51888 [preauth]
+2026-12-12T14:28:15.894520+00:00 ip-172-31-39-192 sshd-session[5914]: Invalid user test1 from 152.52.229.26 port 52098
+2026-12-12T14:28:17.374843+00:00 ip-172-31-39-192 sshd-session[5914]: error: maximum authentication attempts exceeded for invalid user test1 from 152.52.229.26 port 52098 ssh2 [preauth]
+2026-12-12T14:28:17.375091+00:00 ip-172-31-39-192 sshd-session[5914]: Disconnecting invalid user test1 152.52.229.26 port 52098: Too many authentication failures [preauth]
+2026-12-12T14:28:25.285780+00:00 ip-172-31-39-192 sshd-session[5918]: Invalid user test1 from 152.52.229.26 port 52226
+2026-12-12T14:28:26.286407+00:00 ip-172-31-39-192 sudo: ubuntu : TTY=/dev/pts/1 ; PWD=/home/ubuntu/DevOps-Fundamentals-Project ; USER=root ; COMMAND=/usr/bin/grep -i Failed password\\|Invalid user\\|authentication failure /var/log/auth.log
+2026-12-12T14:28:26.383587+00:00 ip-172-31-39-192 sudo: ubuntu : TTY=/dev/pts/1 ; PWD=/home/ubuntu/DevOps-Fundamentals-Project ; USER=root ; COMMAND=/usr/bin/grep -i Failed password\\|Invalid user\\|authentication failure /var/log/auth.log
+
+2. SSH LOGIN ACTIVITY
+--------------------------------------------------------------------
+2026-12-12T05:48:59.104620+00:00 ip-172-31-39-192 sshd-session[1107]: Accepted publickey for ubuntu from 13.239.158.4 port 54400 ssh2: ED25519 SHA256:N0W3reDgr3uVXkO3k8nJNJU781CoM3qMCV1rxP0ioOM
+2026-12-12T05:48:59.107787+00:00 ip-172-31-39-192 sshd-session[1107]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-12-12T06:09:05.475530+00:00 ip-172-31-39-192 sshd-session[1107]: pam_unix(sshd:session): session closed for user ubuntu
+2026-12-12T11:49:56.937879+00:00 ip-172-31-39-192 sshd-session[987]: Accepted publickey for ubuntu from 13.239.158.5 port 8287 ssh2: ED25519 SHA256:l66JiTq3RYhKxFt5v+tnh0PmjWxnJj2nTLpddDXBt38
+2026-12-12T11:49:56.941224+00:00 ip-172-31-39-192 sshd-session[987]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-12-12T12:55:10.659091+00:00 ip-172-31-39-192 sshd-session[987]: pam_unix(sshd:session): session closed for user ubuntu
+2026-12-12T12:55:18.537011+00:00 ip-172-31-39-192 sshd-session[3382]: Accepted publickey for ubuntu from 13.239.158.4 port 64768 ssh2: ED25519 SHA256:dCgTslkx7EQeAYYHiarO4qtLlZtNQWABbj231oMViOw
+2026-12-12T12:55:18.538655+00:00 ip-172-31-39-192 sshd-session[3382]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-12-12T13:26:20.484580+00:00 ip-172-31-39-192 sshd-session[3382]: pam_unix(sshd:session): session closed for user ubuntu
+2026-12-12T13:34:02.221477+00:00 ip-172-31-39-192 sshd-session[4124]: Accepted publickey for ubuntu from 13.239.158.5 port 49496 ssh2: ED25519 SHA256:7GzY2+FUlBhS7G7/LvcGI8soznz82iEGmDvAXRFMmcM
+2026-12-12T13:34:02.239407+00:00 ip-172-31-39-192 sshd-session[4124]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-12-12T14:14:54.173534+00:00 ip-172-31-39-192 sshd-session[4985]: Accepted publickey for ubuntu from 13.239.158.4 port 61144 ssh2: ED25519 SHA256:NoT2Rin7id97ovVPK5OArkDMYVe+ijJevpn8rWfdSVI
+2026-12-12T14:14:54.175268+00:00 ip-172-31-39-192 sshd-session[4985]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-12-12T14:15:04.550971+00:00 ip-172-31-39-192 sshd-session[4124]: pam_unix(sshd:session): session closed for user ubuntu
+
+3. SYSTEM ERRORS
+--------------------------------------------------------------------
+Dec 12 14:25:09 ip-172-31-39-192 sshd-session[5837]: error: maximum authentication attempts exceeded for ubuntu from 152.52.229.26 port 49312 ssh2 [preauth]
+Dec 12 14:25:19 ip-172-31-39-192 sshd-session[5839]: error: maximum authentication attempts exceeded for ubuntu from 152.52.229.26 port 49444 ssh2 [preauth]
+Dec 12 14:25:36 ip-172-31-39-192 sshd-session[5853]: error: maximum authentication attempts exceeded for invalid user test from 152.52.229.26 port 49686 ssh2 [preauth]
+Dec 12 14:25:45 ip-172-31-39-192 sshd-session[5865]: error: maximum authentication attempts exceeded for invalid user test from 152.52.229.26 port 49806 ssh2 [preauth]
+Dec 12 14:26:00 ip-172-31-39-192 sshd-session[5869]: error: maximum authentication attempts exceeded for invalid user user from 152.52.229.26 port 49986 ssh2 [preauth]
+Dec 12 14:26:09 ip-172-31-39-192 sshd-session[5871]: error: maximum authentication attempts exceeded for invalid user user from 152.52.229.26 port 50108 ssh2 [preauth]
+Dec 12 14:26:25 ip-172-31-39-192 sshd-session[5875]: error: maximum authentication attempts exceeded for invalid user oracle from 152.52.229.26 port 50362 ssh2 [preauth]
+Dec 12 14:26:35 ip-172-31-39-192 sshd-session[5877]: error: maximum authentication attempts exceeded for invalid user oracle from 152.52.229.26 port 50474 ssh2 [preauth]
+Dec 12 14:26:50 ip-172-31-39-192 sshd-session[5881]: error: maximum authentication attempts exceeded for invalid user usuario from 152.52.229.26 port 50676 ssh2 [preauth]
+Dec 12 14:26:58 ip-172-31-39-192 sshd-session[5883]: error: maximum authentication attempts exceeded for invalid user usuario from 152.52.229.26 port 50776 ssh2 [preauth]
+Dec 12 14:27:14 ip-172-31-39-192 sshd-session[5887]: error: maximum authentication attempts exceeded for invalid user ftpuser from 152.52.229.26 port 50998 ssh2 [preauth]
+Dec 12 14:27:23 ip-172-31-39-192 sshd-session[5899]: error: maximum authentication attempts exceeded for invalid user ftpuser from 152.52.229.26 port 51116 ssh2 [preauth]
+Dec 12 14:27:50 ip-172-31-39-192 sshd-session[5908]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51518 ssh2 [preauth]
+Dec 12 14:27:59 ip-172-31-39-192 sshd-session[5910]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51644 ssh2 [preauth]
+Dec 12 14:28:17 ip-172-31-39-192 sshd-session[5914]: error: maximum authentication attempts exceeded for invalid user test1 from 152.52.229.26 port 52098 ssh2 [preauth]
+
+4. WARNING MESSAGES
+--------------------------------------------------------------------
+Dec 12 14:25:09 ip-172-31-39-192 sshd-session[5837]: error: maximum authentication attempts exceeded for ubuntu from 152.52.229.26 port 49312 ssh2 [preauth]
+Dec 12 14:25:19 ip-172-31-39-192 sshd-session[5839]: error: maximum authentication attempts exceeded for ubuntu from 152.52.229.26 port 49444 ssh2 [preauth]
+Dec 12 14:25:36 ip-172-31-39-192 sshd-session[5853]: error: maximum authentication attempts exceeded for invalid user test from 152.52.229.26 port 49686 ssh2 [preauth]
+Dec 12 14:25:45 ip-172-31-39-192 sshd-session[5865]: error: maximum authentication attempts exceeded for invalid user test from 152.52.229.26 port 49806 ssh2 [preauth]
+Dec 12 14:26:00 ip-172-31-39-192 sshd-session[5869]: error: maximum authentication attempts exceeded for invalid user user from 152.52.229.26 port 49986 ssh2 [preauth]
+Dec 12 14:26:09 ip-172-31-39-192 sshd-session[5871]: error: maximum authentication attempts exceeded for invalid user user from 152.52.229.26 port 50108 ssh2 [preauth]
+Dec 12 14:26:25 ip-172-31-39-192 sshd-session[5875]: error: maximum authentication attempts exceeded for invalid user oracle from 152.52.229.26 port 50362 ssh2 [preauth]
+Dec 12 14:26:35 ip-172-31-39-192 sshd-session[5877]: error: maximum authentication attempts exceeded for invalid user oracle from 152.52.229.26 port 50474 ssh2 [preauth]
+Dec 12 14:26:50 ip-172-31-39-192 sshd-session[5881]: error: maximum authentication attempts exceeded for invalid user usuario from 152.52.229.26 port 50676 ssh2 [preauth]
+Dec 12 14:26:58 ip-172-31-39-192 sshd-session[5883]: error: maximum authentication attempts exceeded for invalid user usuario from 152.52.229.26 port 50776 ssh2 [preauth]
+Dec 12 14:27:14 ip-172-31-39-192 sshd-session[5887]: error: maximum authentication attempts exceeded for invalid user ftpuser from 152.52.229.26 port 50998 ssh2 [preauth]
+Dec 12 14:27:23 ip-172-31-39-192 sshd-session[5899]: error: maximum authentication attempts exceeded for invalid user ftpuser from 152.52.229.26 port 51116 ssh2 [preauth]
+Dec 12 14:27:50 ip-172-31-39-192 sshd-session[5908]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51518 ssh2 [preauth]
+Dec 12 14:27:59 ip-172-31-39-192 sshd-session[5910]: error: maximum authentication attempts exceeded for invalid user test2 from 152.52.229.26 port 51644 ssh2 [preauth]
+Dec 12 14:28:17 ip-172-31-39-192 sshd-session[5914]: error: maximum authentication attempts exceeded for invalid user test1 from 152.52.229.26 port 52098 ssh2 [preauth]
+
+====================================================================
