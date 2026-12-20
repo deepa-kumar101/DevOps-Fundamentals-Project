@@ -1,12 +1,10 @@
 version: 0.2
 
 phases:
-  install:
-    runtime-versions:
-      nodejs: 20
-    commands:
-      - cd your-subfolder-name   # <-- Replace with your actual folder name
-      - npm install
   build:
     commands:
-      - npm run build           # <-- Runs inside that same folder
+      - echo "Building static site for S3 deployment..."
+
+artifacts:
+  files:
+    - index.html
