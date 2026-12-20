@@ -5,13 +5,8 @@ phases:
     runtime-versions:
       nodejs: 20
     commands:
+      - cd your-subfolder-name   # <-- Replace with your actual folder name
       - npm install
-
   build:
     commands:
-      - npm run build
-
-artifacts:
-  base-directory: dist
-  files:
-    - '**/*'
+      - npm run build           # <-- Runs inside that same folder
